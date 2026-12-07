@@ -2,6 +2,10 @@
 
 # Laravel Go Apollo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-apollo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-apollo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-apollo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-apollo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-apollo?style=flat-square)](LICENSE.md)
+
 Apollo.io API client for [Laravel for Go](https://go.laravel.com): people and company search, person enrichment (single and bulk) and company enrichment.
 
 Go port of [jeffersongoncalves/laravel-apollo](https://github.com/jeffersongoncalves/laravel-apollo). A refused call is a `*apollo.APIError` (the body's `message`, `error` or first error `title`, the status and the whole body); a missing required argument is a `*apollo.ArgumentError` and sends nothing.
